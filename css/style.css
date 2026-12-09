@@ -1,0 +1,222 @@
+body{
+    margin: 0;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+    
+}
+
+
+h1,h2,h3,h4,h5,h6,p{
+    margin-block: 0px;
+}
+a,span{
+    display: inline-block;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+ul{
+    padding-left: 0;
+    text-decoration: none;
+    list-style: none;
+}
+.py-8{
+    padding-block: 5rem;
+}
+.pb-8{
+    padding-bottom: 5rem;
+}
+img{
+    width: 100%;
+    display: block;
+}
+button{
+    text-decoration: none;
+    border: 0;  
+}
+.max-w-600{
+    max-width: 600px;
+}
+.circle-div{
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+}
+.instruc-div{
+    width: 40px;
+    height: 40px;
+}
+/* ============================================= */
+/* bg colors */
+.bg-FFEDD4{
+    background-color: #FFEDD4;
+}
+
+.bg-FFFBEA{
+    background-color: #FFFBEA;
+}
+
+.bg-FF6900{
+    background-color: #FF6900;
+}
+
+.bg-FFF9EC{
+    background-color: #FFF9EC;
+}
+
+.bg-F9FAFB{
+    background-color: #F9FAFB;
+}
+
+.bg-DBEAFE{
+    background-color: #DBEAFE;
+}
+
+.bg-FEF9C2{
+    background-color: #FEF9C2;
+}
+
+.bg-155DFC{
+    background-color: #155DFC;
+}
+
+.bg-FFE2E2{
+    background-color: #FFE2E2;
+}
+
+.bg-DBFCE7{
+    background-color: #DBFCE7;
+}
+
+.bg-FCE7F3{
+    background-color: #FCE7F3;
+}
+
+.bg-FFFBEB{
+    background-color: #FFFBEB;
+}
+
+.bg-FEF2F2{
+    background-color: #FEF2F2;
+}
+/* =========== */
+.b-FFB900{
+    border-color: #FFB900;
+}
+.b-FEF2F2{
+    border-color: #FEF2F2;
+}
+.b-FB2C36{
+    border-color: #FB2C36;
+}
+
+/* =========== */
+.fg-red{
+    color: #FB2C36;
+}
+
+/* *============================================ */
+
+.nav-img{
+    border: 2px solid #FFB86A;
+}
+
+.rate{
+    top: 20px;
+    left: 20px;
+}
+
+
+.right-nav:hover  {
+    color: #F54900;
+}
+
+.left-nav{
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(to right , #FF6500 , #FC3135 90%);
+    border-radius: 50%;
+}
+
+
+
+
+.btn-change{
+    background: linear-gradient(to right , #FF6500 , #FC3135 90%);
+    transition: all 0.2s ;
+}
+.btn-change:hover{
+    transform: scale(1.05);
+    background: linear-gradient(to right , #F44600 , #EC1800 70%);
+
+}
+
+
+.meal-tabs {
+    /* flex: 1; */
+    min-height: 400px;
+    overflow-y: auto;
+    overflow-x: hidden;
+} 
+.meal-info {
+    height: 100vh;
+    /* display: flex;
+    flex-direction: column; */
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+.meal-photo{
+    height: 100vh;
+}
+
+.nav-tabs .nav-link{
+    color: #6B7280;
+    transition: color 0.2s ease;
+}
+.nav-tabs .nav-link.active{
+    color: #FF6900;
+    border: none; 
+    border-bottom: 2px solid #FF6900;
+}
+.nav-tabs .nav-link:not(.active):hover{
+    color: #364153;
+    background-color: transparent;
+    border-color: transparent;
+}
+
+
+.save , .share{
+    transition: all 0.2s;
+}
+.save:hover , .share:hover{
+    background-color: #FFD6A7;
+}
+
+
+
+.meal-container {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+
+.meal-info{
+    
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.meal-info::-webkit-scrollbar,
+.meal-tabs::-webkit-scrollbar {
+    width: 6px;
+}
+.meal-info::-webkit-scrollbar-thumb,
+.meal-tabs::-webkit-scrollbar-thumb {
+    background-color: #FBD5CC;
+    border-radius: 7px;
+}
